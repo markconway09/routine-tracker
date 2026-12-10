@@ -1,0 +1,8 @@
+node_modules/
+src-tauri/target/
+.ui-build/
+dist/
+legacy-electron/dist/
+legacy-electron/node_modules/
+.claude/
+*.log

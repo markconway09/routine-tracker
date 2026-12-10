@@ -1,0 +1,44 @@
+{
+  "name": "daily-streaks",
+  "productName": "Daily Streaks",
+  "version": "1.0.6",
+  "description": "Workout, diet and job-application streak tracker",
+  "author": "Mark",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "icon": "node scripts/make-icon.js",
+    "dist": "node scripts/release.js"
+  },
+  "build": {
+    "appId": "com.dailystreaks.app",
+    "productName": "Daily Streaks",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "build/icon.png",
+      "update-config.json",
+      "exercise-guides.js",
+      "assets/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.2.3",
+    "electron-builder": "^26.18.0"
+  }
+}

@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Main window. The app's own commands (notify, search_foods, ...) are allowed by default; plugins are only used from Rust.","local":true,"windows":["main"],"permissions":["core:default"]}}

@@ -1,0 +1,17 @@
+{
+  "name": "daily-streaks",
+  "productName": "Daily Streaks",
+  "version": "1.0.9",
+  "private": true,
+  "description": "Workout and diet tracker (Tauri 2 desktop app)",
+  "author": "Mark",
+  "scripts": {
+    "start": "tauri dev",
+    "build": "tauri build",
+    "dist": "node scripts/release.js",
+    "icon": "node scripts/make-icon.js && tauri icon build/icon.png -o src-tauri/icons"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.4"
+  }
+}
